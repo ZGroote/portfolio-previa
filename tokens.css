@@ -1,0 +1,132 @@
+/* ==========================================================================
+   Tokens do portfólio João Groote · direção "Noite de prancheta" (08/12/2026)
+   Um só visual (os temas Neon e Arcade saíram). Rampa neutra "tinta" puxada
+   para o azul da noite; a menta da marca B09 é o único acento e aparece pouco:
+   cotas, seleção, o "Depois" e o progresso. Botão principal em off-white.
+   Título em serifa editorial, interface em IBM Plex Sans, medidas em Plex Mono.
+   Base: unslop (Damir Sokolovsky, CC BY 4.0). Backup do anterior:
+   .design/portfolio/antes-unslop/
+   As réplicas e demos NÃO usam estes tokens.
+   ========================================================================== */
+
+:root {
+  color-scheme: dark;
+
+  /* ---------- Cor: rampa tinta ---------- */
+  --color-bg-deep:      #07080d;
+  --color-bg-primary:   #0b0d14;
+  --color-bg-secondary: #11141c;   /* cartões */
+  --color-bg-tertiary:  #1a1e28;   /* inputs, linha ativa */
+  --color-bg-inverse:   #eef0f5;
+
+  --color-text-primary:   #eef0f5;
+  --color-text-secondary: #a3a9b8;
+  --color-text-tertiary:  #7a8296; /* meta e legendas, nunca corpo */
+  --color-text-inverse:   #0b0d14;
+  --color-text-link:      #eef0f5;
+  --color-text-on-accent: #06231c;
+
+  --color-border-primary:   rgba(238, 240, 245, .09);
+  --color-border-secondary: rgba(238, 240, 245, .05);
+  --color-border-strong:    rgba(238, 240, 245, .18);
+  --color-border-focus:     #5be7c4;
+
+  --color-accent-primary:        #5be7c4; /* menta da marca: cotas, seleção, progresso */
+  --color-accent-primary-hover:  #84f0d6;
+  --color-accent-primary-active: #3fd1ad;
+
+  --color-status-success: #4cc38a;
+  --color-status-warning: #f5c451;
+  --color-status-error:   #e5484d;
+  --color-status-info:    #8fb4ff;
+
+  --color-surface-overlay: rgba(5, 6, 10, .8);
+
+  /* ---------- Tipografia ---------- */
+  --font-family-display: "Instrument Serif", "Times New Roman", serif;
+  --font-family-body:    "IBM Plex Sans", system-ui, sans-serif;
+  --font-family-mono:    "IBM Plex Mono", ui-monospace, monospace;
+
+  --font-size-xs:   .75rem;    /* 12 · meta, cotas */
+  --font-size-sm:   .875rem;   /* 14 · nav, legendas */
+  --font-size-base: 1.0625rem; /* 17 · corpo (≥16 evita zoom no iOS) */
+  --font-size-md:   1.1875rem; /* 19 · lead */
+  --font-size-lg:   1.5rem;    /* 24 · h3 */
+  --font-size-xl:   2rem;      /* 32 */
+  --font-size-2xl:  clamp(2.5rem, 5.2vw, 4.25rem);  /* h2 */
+  --font-size-3xl:  clamp(2.75rem, 8vw, 7.5rem);    /* hero */
+
+  --font-weight-normal:   400;
+  --font-weight-medium:   500;
+  --font-weight-semibold: 500; /* a direção usa só 400 e 500 */
+  --font-weight-bold:     500;
+
+  --line-height-tight:   1;
+  --line-height-snug:    1.15;
+  --line-height-normal:  1.6;
+
+  --letter-spacing-tight:  -.02em;
+  --letter-spacing-normal: 0;
+
+  /* ---------- Espaço: grade de 4px ---------- */
+  --space-0: 0;
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+  --space-11: 192px;
+  --space-gutter: clamp(20px, 4vw, 48px);
+  --space-section: clamp(96px, 14vw, 192px);
+
+  /* ---------- Layout ---------- */
+  --max-width-content: 68ch;
+  --max-width-wide:    1320px;
+
+  --border-width: 1px;
+  --border-radius-sm:   6px;
+  --border-radius-md:   12px;   /* controles 8–10 · cartões 12–16 */
+  --border-radius-lg:   16px;
+  --border-radius-full: 10px;   /* botões: raio de controle, não pílula */
+
+  --shadow-sm:    inset 0 1px 0 rgba(255, 255, 255, .08);
+  --shadow-md:    0 1px 0 rgba(255, 255, 255, .04) inset;
+  --shadow-lg:    0 40px 120px rgba(0, 0, 0, .6);
+  --shadow-focus: 0 0 0 2px var(--color-bg-primary), 0 0 0 4px var(--color-border-focus);
+
+  /* ---------- Movimento: uma curva só ---------- */
+  --duration-fast:    160ms;
+  --duration-normal:  240ms;
+  --duration-slow:    480ms;
+  --duration-slower:  900ms;
+  --duration-expand:  520ms;  /* card → tela cheia */
+
+  --easing-default: cubic-bezier(.22, 1, .36, 1);
+  --easing-out:     cubic-bezier(.22, 1, .36, 1);
+  --easing-expand:  cubic-bezier(.22, 1, .36, 1);
+
+  /* expansão dos sistemas (js/overlay.js): unfold = a janela abre com linhas de cota */
+  --expand-style: unfold;
+
+  /* ---------- Camadas ---------- */
+  --z-nav: 10;
+  --z-overlay: 100;
+  --z-toast: 200;
+
+  /* Breakpoints: sm 640px · lg 1024px · xl 1280px. Mobile-first com min-width. */
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --duration-normal: 0ms;
+    --duration-slow:   0ms;
+    --duration-slower: 0ms;
+    --duration-expand: 120ms;
+    --expand-style: fade;
+  }
+}

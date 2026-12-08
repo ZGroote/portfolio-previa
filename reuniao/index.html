@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Gerenciar conversa · João Groote</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=Instrument+Serif&display=swap">
+<link rel="stylesheet" href="../tokens.css">
+<link rel="stylesheet" href="../site.css">
+<link rel="stylesheet" href="../agenda.css">
+<script type="module">
+import { agenda, atualizarMemoria, botao, dataBR, link, memoria, mostrarConversa, painel, seletorHorarios } from '../js/agenda.js';
+
+const raiz = document.querySelector('#gerenciar');
+const chave = new URLSearchParams(location.search).get('c');
+let conversa;
+
+function atualizar(conversaAtual) {
+  if (memoria()?.chave === chave) atualizarMemoria(conversaAtual && { ...conversaAtual, chave });
+}
+
+function encerrada(titulo, mensagem = '') {
+  const vista = painel(raiz, titulo);
+  vista.corpo.textContent = mensagem;
+  vista.acoes.append(link('Agendar outra conversa', '../#agendar', ''));
+}
+
+function invalida() {
+  atualizar(null);
+  encerrada('Conversa indisponível', 'Este link pode ser inválido, ou a conversa pode ter sido cancelada ou já passado.');
+}
+
+function exibir(titulo = 'Sua conversa') {
+  const vista = mostrarConversa(raiz, titulo, conversa);
+  vista.acoes.append(botao('Remarcar', () => remarcar()), botao('Cancelar conversa', confirmarCancelamento, 'btn-ghost agenda-perigo'));
+}
+
+function remarcar(aviso = '') {
+  seletorHorarios(raiz, { escolher: confirmarNovoHorario, voltar: exibirConversa, aviso });
+}
+
+function exibirConversa() { exibir(); }
+
+async function salvar(vista, acoes, acao, dados, sucesso) {
+  for (const botao of acoes) botao.disabled = true;
+  vista.corpo.setAttribute('aria-busy', 'true');
+  vista.alerta.textContent = '';
+  const progresso = document.createElement('p');
+  progresso.textContent = acao === 'cancelar' ? 'Cancelando…' : 'Remarcando…';
+  vista.acoes.after(progresso);
+  try {
+    const resultado = await agenda(acao, { chave, ...dados });
+    sucesso(resultado);
+  } catch (erro) {
+    if (erro.codigo === 'chave_invalida') invalida();
+    else if (erro.codigo === 'horario_indisponivel') remarcar('Esse horário acabou de ser reservado. Escolha outro.');
+    else vista.alerta.textContent = erro.message;
+  } finally {
+    progresso.remove();
+    vista.corpo.removeAttribute('aria-busy');
+    for (const botao of acoes) botao.disabled = false;
+  }
+}
+
+function confirmarNovoHorario(inicio, voltar) {
+  const vista = painel(raiz, 'Confirmar novo horário');
+  vista.corpo.textContent = dataBR(inicio, {
+    weekday: 'long', day: 'numeric', month: 'long', year: 'numeric', hour: '2-digit', minute: '2-digit',
+  }) + ' (horário de Brasília)';
+  const confirmar = botao('Confirmar remarcação', () => salvar(vista, [confirmar, anterior], 'remarcar', { inicio }, nova => {
+    conversa = { ...conversa, ...nova };
+    atualizar(conversa);
+    exibir('Conversa remarcada');
+  }), '');
+  const anterior = botao('Voltar aos horários', voltar);
+  vista.acoes.append(confirmar, anterior);
+}
+
+function confirmarCancelamento() {
+  const vista = painel(raiz, 'Cancelar sua conversa?');
+  vista.corpo.textContent = 'O horário será liberado assim que você confirmar.';
+  const manter = botao('Manter conversa', exibirConversa);
+  const cancelar = botao('Confirmar cancelamento', () => salvar(vista, [manter, cancelar], 'cancelar', {}, () => {
+    atualizar(null);
+    encerrada('Conversa cancelada');
+  }), 'btn-ghost agenda-perigo');
+  vista.acoes.append(manter, cancelar);
+}
+
+async function iniciar(foco = false) {
+  if (!chave) { invalida(); return; }
+  painel(raiz, 'Buscando sua conversa…', foco);
+  try {
+    conversa = await agenda('ver', { chave });
+    if (!(Date.parse(conversa.inicio) > Date.now())) { invalida(); return; }
+    atualizar(conversa);
+    exibir();
+  } catch (erro) {
+    if (erro.codigo === 'chave_invalida') { invalida(); return; }
+    const vista = painel(raiz, 'Não foi possível abrir sua conversa', foco);
+    vista.alerta.textContent = erro.message;
+    vista.acoes.append(botao('Tentar de novo', () => iniciar(true)));
+  }
+}
+
+iniciar();
+</script>
+</head>
+<body>
+<nav class="nav agenda-nav" aria-label="Principal">
+  <div class="wrap">
+    <a class="logo" href="../" aria-label="João Groote, início">João Groote<b aria-hidden="true">.</b></a>
+    <a class="btn btn-ghost" href="../">Voltar ao site</a>
+  </div>
+</nav>
+<main class="secao">
+  <div class="wrap">
+    <header class="secao-cab">
+      <p class="folha label">Conversa</p>
+      <h1>Gerenciar conversa</h1>
+    </header>
+    <div class="agenda-painel" id="gerenciar" aria-live="polite"><p>Buscando sua conversa…</p></div>
+  </div>
+</main>
+<footer class="rodape">
+  <div class="wrap"><div class="carimbo"><div><span class="label">Autor</span>João Groote</div></div></div>
+</footer>
+</body>
+</html>

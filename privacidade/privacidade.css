@@ -1,0 +1,19 @@
+﻿.priv-nav .logo, .priv-nav .btn { min-height: 44px; }
+.priv-nav .btn { margin-inline-start: auto; }
+
+.priv-texto {
+  max-width: calc(var(--max-width-content) + 2 * var(--space-gutter));
+  display: grid;
+  gap: var(--space-5);
+  padding-block: var(--space-7);
+}
+
+.priv-texto > :is(header, section) { display: grid; gap: var(--space-3); }
+
+.priv-texto > section {
+  border-top: var(--border-width) solid var(--color-border-primary);
+  padding-top: var(--space-5);
+}
+
+.priv-texto h1 { overflow-wrap: anywhere; }
+.priv-texto p { color: var(--color-text-secondary); }

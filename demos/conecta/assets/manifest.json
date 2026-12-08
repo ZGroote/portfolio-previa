@@ -1,0 +1,23 @@
+{
+  "schema": "liv-proof-manifest-v1",
+  "exportedAtUtc": "2026-10-31T21:00:17.451337+00:00",
+  "sourceModelSHA256": "9d330d032f540d617c870e9074265c0765c7ee953d974e50890ef5903f3ca276",
+  "sceneJSONSHA256": "77840bad30f776ac4fd07c11d8946a404ea8197b58c0eb0e59f8ac9efeef9ead",
+  "files": {
+    "irradiance.rgbm.gz": {
+      "bytes": 17513038,
+      "sha256": "cae930256ef61d8ff6c00cd78223f2e78b97cf7a64bf275167ca0e57cb25c273"
+    },
+    "scene.json.gz": {
+      "bytes": 5664461,
+      "sha256": "0e99d9bb28b84707aeebff7cb88fc575f0793547108d618e5a199c077f0df346"
+    },
+    "unidades.json": {
+      "bytes": 158157,
+      "sha256": "86746fa27e9acd4e354060d867fa35d6bb0c4abf75fdf0694ebc2dfaa63bd78e"
+    }
+  },
+  "meshCount": 55,
+  "bakedMeshes": 42,
+  "exportPurpose": "Parque das Laranjeiras: cena gerada direto do modelo.json, sem a página antiga."
+}

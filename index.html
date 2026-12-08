@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>João Groote · Sistemas sob medida para pequenas e médias empresas</title>
+<meta name="description" content="Transformo operações que vivem em planilha, papel e WhatsApp em sistemas simples de usar. Experimente os sistemas que já estão rodando e agende uma conversa.">
+<meta name="theme-color" content="#0b0d14">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&family=Instrument+Serif&display=swap">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="agenda.css">
+<script type="module" src="js/agenda.js"></script>
+<script src="js/telemetria.js" data-projeto="portfolio"></script>
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+
+<a class="sr-only" href="#sistemas">Pular para os sistemas</a>
+
+<nav class="nav" aria-label="Principal">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="João Groote, início">João Groote<b aria-hidden="true">.</b></a>
+    <ul class="nav-links">
+      <li><a href="#sistemas">Sistemas</a></li>
+      <li><a href="#como-trabalho">Como trabalho</a></li>
+      <li><a href="#sobre">Sobre</a></li>
+    </ul>
+    <a class="btn btn-sm" href="#agendar">Agendar<span class="sr-only"> conversa</span></a>
+  </div>
+</nav>
+
+<main>
+<header class="hero" id="inicio">
+  <div class="wrap hero-texto">
+    <p class="hero-sobre entra">Sistemas sob medida para pequenas e médias empresas</p>
+    <h1 class="hero-titulo"><span class="linha"><span>Do rascunho</span></span> <span class="linha"><span>ao sistema no ar</span></span></h1>
+    <div class="hero-pe">
+      <p class="lead entra">Se a sua operação ainda vive em planilha, papel ou WhatsApp, eu transformo isso num sistema simples de usar, feito do jeito que o seu negócio já funciona.</p>
+      <div class="hero-acoes entra">
+        <a class="btn" href="#sistemas">Ver os sistemas</a>
+        <a class="btn btn-ghost" href="#agendar">Agendar conversa</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap hero-peca">
+    <figure class="peca">
+      <div class="peca-corpo">
+      <span class="cota cota-x" aria-hidden="true"><b>1280 px</b></span>
+      <span class="cota cota-y" aria-hidden="true"><b>800 px</b></span>
+      <button class="janela" type="button" data-sistema="crm-rovya" aria-label="Experimentar o CRM de gestão da Rovya">
+        <span class="janela-barra" aria-hidden="true"><i></i><i></i><i></i><span>CRM de gestão · Rovya</span></span>
+        <picture>
+          <source media="(max-width: 639px)" srcset="demos/crm-rovya/capa-m.webp">
+          <img src="demos/crm-rovya/capa.webp" width="1280" height="800" alt="Tela inicial do CRM de gestão da Rovya, com próximos passos, funil e entregas" fetchpriority="high">
+        </picture>
+        <span class="janela-convite" aria-hidden="true">Experimentar <span>→</span></span>
+      </button>
+      </div>
+      <figcaption><span>Escala 1:1</span> O CRM da Rovya, rodando com dados fictícios. Clique e use</figcaption>
+    </figure>
+  </div>
+</header>
+
+<section class="secao" id="sistemas" aria-labelledby="t-sistemas">
+  <div class="wrap">
+    <header class="secao-cab revela">
+      <p class="indice"><span>01</span>Sistemas</p>
+      <h2 id="t-sistemas">Sistemas que já estão rodando</h2>
+      <p>Abra qualquer um e use. Os dados são fictícios, o sistema é de verdade.</p>
+    </header>
+    <ul class="sistemas" id="lista-sistemas"></ul>
+  </div>
+</section>
+
+<section class="secao" id="como-trabalho" aria-labelledby="t-como">
+  <div class="wrap">
+    <header class="secao-cab revela">
+      <p class="indice"><span>02</span>Processo</p>
+      <h2 id="t-como">Como trabalho</h2>
+      <p>Você acompanha cada etapa e só investe no sistema completo depois de ver a ideia funcionando.</p>
+    </header>
+    <ol class="etapas">
+      <li><h3>Conversa</h3><p>Entendo como o seu negócio funciona hoje, onde dói e o que precisa mudar. Sem lista de telas, sem jargão.</p></li>
+      <li><h3>Protótipo</h3><p>Em poucos dias você mexe numa versão clicável e valida antes de investir no sistema todo.</p></li>
+      <li><h3>Construção</h3><p>Entregas pequenas e testadas, que você usa e aprova a cada etapa.</p></li>
+      <li><h3>No ar</h3><p>Publicação, domínio, treinamento da equipe e suporte depois da entrega.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- Depoimentos: só aparece quando houver frase aprovada (Sabrina; gestor da indústria). Tarefa 14. -->
+<section class="secao" id="depoimentos" aria-labelledby="t-depo" hidden>
+  <div class="wrap">
+    <header class="secao-cab"><p class="indice"><span>03</span>Clientes</p><h2 id="t-depo">O que dizem</h2></header>
+  </div>
+</section>
+
+<section class="secao" id="sobre" aria-labelledby="t-sobre">
+  <div class="wrap">
+    <header class="secao-cab revela">
+      <p class="indice"><span>03</span>Sobre</p>
+      <h2 id="t-sobre">Quem constrói</h2>
+    </header>
+    <!-- TODO(João): foto. Quando chegar, entra como <img class="retrato"> antes da frase -->
+    <div class="sobre revela">
+      <!-- TODO(João): revisar a bio -->
+      <p class="sobre-frase">Sou o João, desenvolvedor de sistemas. Transformo processos que vivem em papel e planilha em sistemas que a equipe usa de verdade.</p>
+      <div class="sobre-texto">
+        <p>Já fiz CRM de gestão para agência, app de manutenção para chão de fábrica e maquete 3D que vende apartamento antes de ele existir. Cuido de tudo: da conversa inicial ao sistema publicado e funcionando.</p>
+        <ul class="tags" aria-label="Tecnologias">
+          <li>JavaScript</li><li>TypeScript</li><li>React</li><li>Next.js</li><li>Python</li><li>FastAPI</li><li>three.js</li><li>Supabase</li><li>PostgreSQL</li><li>Firebase</li><li>Blender</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="secao secao-agendar" id="agendar" aria-labelledby="t-agendar">
+  <div class="wrap agendar">
+    <header class="agendar-cab revela">
+      <p class="indice"><span>04</span>Conversa</p>
+      <h2 id="t-agendar">Vamos tirar o seu sistema do papel?</h2>
+      <p>Escolha um horário: a conversa já cai na minha agenda, com link do Google Meet. Leva 30 minutos e não tem compromisso.</p>
+      <p class="feito-por-mim">Este agendamento também foi feito por mim</p>
+    </header>
+    <div class="agenda-painel" id="agenda-app" aria-live="polite"><p>Carregando horários…</p></div>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="wrap">
+    <div class="carimbo">
+      <div><span class="label">Projeto</span>Portfólio</div>
+      <div><span class="label">Autor</span>João Groote</div>
+      <div><span class="label">Escala</span>1:1</div>
+      <div><span class="label">Folha</span>01 / 01 · 2026</div>
+      <div class="links">
+        <!-- TODO(João): links reais -->
+        <a href="#">LinkedIn</a><a href="#">GitHub</a><a href="#">E-mail</a><a href="privacidade/">Privacidade</a><a class="discreto" href="painel/" rel="nofollow">Painel</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

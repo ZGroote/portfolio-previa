@@ -1,0 +1,23 @@
+/* Réplica de teste: identidade própria, não usa tokens da moldura */
+.replica-_teste { font: 15px/1.4 system-ui, sans-serif; color: #1d2433; background: #f3f5f9; }
+
+/* vitrine */
+.replica-_teste.vit { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 14px; }
+.replica-_teste.vit .col { position: relative; background: #fff; border-radius: 8px; padding: 10px; font-size: 12px; }
+.replica-_teste.vit .card { position: absolute; top: 34px; left: 10px; width: calc(100% - 20px); height: 34px; background: #4f7cff; border-radius: 6px; }
+.replica-_teste.vit.rodando .card { animation: teste-desliza 3s ease-in-out infinite; }
+@keyframes teste-desliza { 0%, 30% { transform: translateX(0); } 60%, 100% { transform: translateX(calc(100% + 30px)); } }
+
+/* app */
+.replica-_teste.app { min-height: 100%; display: grid; grid-template-rows: auto 1fr auto; gap: 12px; padding: 16px; }
+.replica-_teste .barra { display: flex; justify-content: space-between; align-items: center; gap: 12px; background: #fff; border-radius: 10px; padding: 10px 14px; }
+.replica-_teste .quadro { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.replica-_teste.mobile .quadro { grid-template-columns: 1fr; }
+.replica-_teste .col { background: #e6eaf2; border-radius: 10px; padding: 12px; min-height: 140px; }
+.replica-_teste h3 { margin: 0 0 8px; font-size: 13px; text-transform: uppercase; letter-spacing: .05em; color: #4a5468; }
+.replica-_teste button { min-height: 44px; padding: 0 14px; border: 0; border-radius: 8px; background: #4f7cff; color: #fff; font: 600 14px system-ui, sans-serif; cursor: pointer; }
+.replica-_teste .pedido { display: grid; gap: 8px; background: #fff; border-radius: 8px; padding: 10px; box-shadow: 0 1px 2px #0002; cursor: grab; }
+.replica-_teste .pedido button { background: #1d2433; justify-self: start; }
+.replica-_teste .alvo { outline: 3px solid #ff8a00; outline-offset: 3px; animation: teste-pulso 1.4s ease-in-out infinite; }
+@keyframes teste-pulso { 50% { outline-color: #ff8a0055; } }
+@media (prefers-reduced-motion: reduce) { .replica-_teste .alvo, .replica-_teste.vit .card { animation: none; } }

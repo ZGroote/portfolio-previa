@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Finalistas — Blueprint e Terminal</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+<style>
+  body { margin: 0; background: #2a2d33; font-family: Inter, sans-serif; color: #e8eaf0; }
+  .wrap { max-width: 1800px; margin: 0 auto; padding: 0 32px; }
+  h1 { font: 700 40px 'Space Grotesk', sans-serif; margin: 40px 0 4px; }
+  h2 { font: 700 26px 'Space Grotesk', sans-serif; margin: 48px 0 4px; }
+  .sub { color: #b4bac6; margin: 0 0 20px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, 420px); gap: 24px; justify-content: center; }
+  .card { width: 420px; height: 315px; display: flex; flex-direction: column; border-radius: 10px; overflow: hidden; box-shadow: 0 8px 24px rgba(0,0,0,.35); }
+  .stage { flex-grow: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; gap: 10px; }
+  .cap { height: 38px; padding: 0 16px; display: flex; align-items: center; font: 12px Inter, sans-serif; }
+  .cap b { margin-right: 8px; }
+
+  /* ---------- Blueprint ---------- */
+  .bp { background-color: #17345f; color: #fff; font-family: 'Space Mono', monospace;
+        background-image: linear-gradient(rgba(255,255,255,.07) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.07) 1px, transparent 1px);
+        background-size: 14px 14px; }
+  .bp .cap { background: #17345f; border-top: 1px solid #c9d6ea; color: #c9d6ea; }
+  .bp .cap b { color: #fff; }
+  .bp .name { font-weight: 700; font-size: 32px; letter-spacing: .06em; line-height: 1; }
+  .bp .tag { font-size: 9px; letter-spacing: .3em; color: #c9d6ea; }
+  .dim { display: flex; align-items: center; gap: 6px; font-size: 8px; color: #c9d6ea; }
+  .dim i { flex-grow: 1; height: 1px; background: currentColor; }
+  .dim s { width: 1px; height: 10px; background: currentColor; }
+  .tb { position: absolute; right: 14px; bottom: 10px; border: 1px solid #c9d6ea; font-size: 7px; display: grid; grid-template-columns: 1fr 1fr; color: #e4ecf7; }
+  .tb span { padding: 2px 6px; }
+  .tb span:nth-child(odd) { border-right: 1px solid #c9d6ea; }
+  .tb span:nth-child(-n+2) { border-bottom: 1px solid #c9d6ea; }
+
+  /* ---------- Terminal ---------- */
+  .tm { background: #0b0e0b; color: #e6edf3; font-family: 'JetBrains Mono', monospace; }
+  .tm .cap { border-top: 1px solid #21262d; color: #8b949e; font-family: Inter, sans-serif; }
+  .tm .cap b { color: #e6edf3; }
+  .g { color: #7ee787; } .c { color: #8b949e; } .k { color: #ff7b72; } .s { color: #a5d6ff; } .f { color: #d2a8ff; } .y { color: #ffa657; }
+  .cur { display: inline-block; width: .55em; height: 1em; background: #7ee787; vertical-align: -0.12em; animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .cur { animation: none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Finalistas: 15 variações de cada</h1>
+<p class="sub">Blueprint e Terminal feitos aqui. Cubo isométrico e Pixel estão sendo gerados no Gemini.</p>
+
+<!-- =================== BLUEPRINT =================== -->
+<h2>Blueprint</h2>
+<p class="sub">Linguagem de planta técnica: grade, cotas, carimbo.</p>
+<div class="grid">
+
+<section class="card bp"><div class="stage">
+  <div class="dim" style="width:320px"><s></s><i></i>escala 1:1<i></i><s></s></div>
+  <div class="name">JOÃO GROOTE</div><div class="tag">SISTEMAS · 3D · PRODUTO</div>
+  <div class="tb"><span>PROJETO</span><span>MARCA</span><span>DES.</span><span>J.G.</span></div>
+</div><div class="cap"><b>B01</b>Original</div></section>
+
+<section class="card bp" style="background-color:#f4f7fb;color:#17345f;background-image:linear-gradient(rgba(23,52,95,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(23,52,95,.08) 1px,transparent 1px)"><div class="stage">
+  <div class="dim" style="width:320px;color:#4a6489"><s></s><i></i>escala 1:1<i></i><s></s></div>
+  <div class="name">JOÃO GROOTE</div><div class="tag" style="color:#4a6489">SISTEMAS · 3D · PRODUTO</div>
+</div><div class="cap" style="background:#f4f7fb;border-top:1px solid #17345f;color:#4a6489"><b style="color:#17345f">B02</b>Papel claro (cópia heliográfica)</div></section>
+
+<section class="card bp"><div class="stage" style="flex-direction:row;gap:12px">
+  <div class="dim" style="flex-direction:column;height:120px;width:auto"><s style="width:10px;height:1px"></s><i style="width:1px;height:auto"></i><span style="writing-mode:vertical-rl">120</span><i style="width:1px;height:auto"></i><s style="width:10px;height:1px"></s></div>
+  <div style="display:flex;flex-direction:column;gap:6px">
+    <div style="font:700 110px/0.9 'Space Mono',monospace;letter-spacing:-.04em;border:1px dashed #c9d6ea;padding:4px 8px">JG</div>
+    <div class="dim" style="width:100%"><s></s><i></i>180<i></i><s></s></div>
+  </div>
+</div><div class="cap"><b>B03</b>Monograma cotado</div></section>
+
+<section class="card bp"><div class="stage" style="flex-direction:row;gap:16px">
+  <div style="display:flex;flex-direction:column;gap:2px" class="name"><span style="font-size:46px">JOÃO</span><span style="font-size:46px">GROOTE</span></div>
+  <div class="dim" style="flex-direction:column;height:96px"><s style="width:10px;height:1px"></s><i style="width:1px"></i><s style="width:10px;height:1px"></s></div>
+</div><div class="cap"><b>B04</b>Empilhado com cota vertical</div></section>
+
+<section class="card bp"><div class="stage" style="flex-direction:row;gap:18px">
+  <svg width="86" height="86" viewBox="0 0 86 86" aria-hidden="true"><circle cx="43" cy="43" r="38" fill="none" stroke="#fff" stroke-width="2"/><line x1="5" y1="43" x2="81" y2="43" stroke="#fff" stroke-width="2"/><text x="43" y="34" text-anchor="middle" font-family="Space Mono" font-weight="700" font-size="22" fill="#fff">J</text><text x="43" y="68" text-anchor="middle" font-family="Space Mono" font-weight="700" font-size="22" fill="#fff">G</text><path d="M81 43 L66 30 L66 56 Z" fill="#fff"/></svg>
+  <div style="display:flex;flex-direction:column;gap:6px"><div class="name" style="font-size:26px">JOÃO GROOTE</div><div class="tag">CORTE A — SISTEMAS</div></div>
+</div><div class="cap"><b>B05</b>Marcador de corte (símbolo de seção)</div></section>
+
+<section class="card bp"><div class="stage" style="flex-direction:row;gap:18px">
+  <svg width="70" height="90" viewBox="0 0 70 90" aria-hidden="true"><circle cx="35" cy="50" r="30" fill="none" stroke="#c9d6ea" stroke-width="1.5"/><path d="M35 14 L47 62 L35 54 L23 62 Z" fill="#fff"/><text x="35" y="10" text-anchor="middle" font-family="Space Mono" font-weight="700" font-size="11" fill="#fff">N</text></svg>
+  <div style="display:flex;flex-direction:column;gap:6px"><div class="name" style="font-size:28px">JOÃO GROOTE</div><div class="tag">NORTE: SISTEMAS QUE FUNCIONAM</div></div>
+</div><div class="cap"><b>B06</b>Rosa dos ventos / norte</div></section>
+
+<section class="card bp"><div class="stage">
+  <div style="border:2px solid #fff;display:grid;grid-template-columns:2fr 1fr;width:330px;font-size:9px">
+    <div style="grid-column:1/3;padding:10px 12px;border-bottom:1px solid #fff"><div style="font-size:8px;color:#c9d6ea">PROJETO</div><div class="name" style="font-size:28px;margin-top:4px">JOÃO GROOTE</div></div>
+    <div style="padding:6px 12px;border-right:1px solid #fff"><span style="color:#c9d6ea">ESCOPO</span><br>SISTEMAS · 3D · PRODUTO</div>
+    <div style="padding:6px 12px"><span style="color:#c9d6ea">FOLHA</span><br>01/01</div>
+  </div>
+</div><div class="cap"><b>B07</b>O carimbo da prancha vira a marca</div></section>
+
+<section class="card bp" style="background-color:#f3efe6;color:#3a3a3a;background-image:linear-gradient(rgba(60,60,60,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(60,60,60,.07) 1px,transparent 1px)"><div class="stage">
+  <div class="dim" style="width:320px;color:#777"><s></s><i></i>esboço<i></i><s></s></div>
+  <div class="name" style="font-weight:400;letter-spacing:.1em;text-decoration:underline wavy #d04a2b 1px;text-underline-offset:10px">JOÃO GROOTE</div>
+  <div class="tag" style="color:#666">DO RASCUNHO AO SISTEMA</div>
+</div><div class="cap" style="background:#f3efe6;border-top:1px solid #bbb;color:#555"><b style="color:#222">B08</b>Grafite no papel milimetrado, risco vermelho</div></section>
+
+<section class="card bp" style="background-color:#0d0f14;color:#5be7c4;background-image:linear-gradient(rgba(91,231,196,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(91,231,196,.08) 1px,transparent 1px)"><div class="stage">
+  <div class="dim" style="width:320px;color:#5be7c4"><s></s><i></i>escala 1:1<i></i><s></s></div>
+  <div class="name" style="color:#e8eaf0">JOÃO GROOTE</div><div class="tag" style="color:#5be7c4">SISTEMAS · 3D · PRODUTO</div>
+</div><div class="cap" style="background:#0d0f14;border-top:1px solid #2a3b38;color:#8fb8ad"><b style="color:#e8eaf0">B09</b>Blueprint nas cores do portfólio</div></section>
+
+<section class="card bp"><div class="stage" style="flex-direction:row;gap:16px">
+  <svg width="150" height="110" viewBox="0 0 150 110" aria-hidden="true" fill="none" stroke="#fff" stroke-width="5">
+    <path d="M10 10 H55 M40 10 V80 Q40 100 20 100 H10"/>
+    <path d="M140 10 H80 V100 H140 V60 H110"/>
+    <path d="M140 60 A30 30 0 0 0 140 30" stroke-width="1.2" stroke-dasharray="3 3"/>
+    <line x1="140" y1="10" x2="140" y2="30" stroke-width="1.2"/>
+  </svg>
+  <div style="display:flex;flex-direction:column;gap:6px"><div class="name" style="font-size:22px">JOÃO<br>GROOTE</div><div class="tag">PLANTA BAIXA</div></div>
+</div><div class="cap"><b>B10</b>JG desenhado como planta baixa (paredes e porta)</div></section>
+
+<section class="card bp"><div class="stage">
+  <div style="display:flex;gap:84px;position:absolute;top:22px;left:70px">
+    <span style="width:22px;height:22px;border:1px solid #fff;border-radius:50%;display:grid;place-items:center;font-size:10px">A</span>
+    <span style="width:22px;height:22px;border:1px solid #fff;border-radius:50%;display:grid;place-items:center;font-size:10px">B</span>
+    <span style="width:22px;height:22px;border:1px solid #fff;border-radius:50%;display:grid;place-items:center;font-size:10px">C</span>
+  </div>
+  <div style="display:flex;flex-direction:column;gap:56px;position:absolute;left:20px;top:80px">
+    <span style="width:22px;height:22px;border:1px solid #fff;border-radius:50%;display:grid;place-items:center;font-size:10px">1</span>
+    <span style="width:22px;height:22px;border:1px solid #fff;border-radius:50%;display:grid;place-items:center;font-size:10px">2</span>
+  </div>
+  <div class="name" style="margin-left:30px">JOÃO GROOTE</div>
+</div><div class="cap"><b>B11</b>Eixos de projeto (A, B, C / 1, 2)</div></section>
+
+<section class="card bp" style="background-image:none"><div class="stage">
+  <div class="dim" style="width:320px"><s></s><i></i>1:1<i></i><s></s></div>
+  <div class="name">JOÃO GROOTE</div>
+</div><div class="cap"><b>B12</b>Mínimo: sem grade, só a cota</div></section>
+
+<section class="card bp"><div class="stage">
+  <svg width="150" height="150" viewBox="0 0 150 150" aria-hidden="true">
+    <circle cx="75" cy="75" r="52" fill="none" stroke="#fff" stroke-width="2"/>
+    <line x1="75" y1="5" x2="75" y2="145" stroke="#c9d6ea" stroke-width="1"/><line x1="5" y1="75" x2="145" y2="75" stroke="#c9d6ea" stroke-width="1"/>
+    <rect x="42" y="52" width="66" height="46" fill="#17345f"/>
+    <text x="75" y="88" text-anchor="middle" font-family="Space Mono" font-weight="700" font-size="34" fill="#fff">JG</text>
+  </svg>
+</div><div class="cap"><b>B13</b>Marca de registro, serve de avatar</div></section>
+
+<section class="card bp"><div class="stage">
+  <div class="name" style="font-size:30px">JOÃO GROOTE</div>
+  <div style="position:absolute;left:44px;top:60px;font-size:9px;color:#c9d6ea;display:flex;align-items:center;gap:6px">SISTEMAS<i style="width:40px;height:1px;background:#c9d6ea;transform:rotate(25deg);transform-origin:left"></i></div>
+  <div style="position:absolute;right:46px;top:58px;font-size:9px;color:#c9d6ea;display:flex;align-items:center;gap:6px"><i style="width:40px;height:1px;background:#c9d6ea;transform:rotate(-25deg);transform-origin:right"></i>3D</div>
+  <div style="position:absolute;left:50%;bottom:58px;transform:translateX(-50%);font-size:9px;color:#c9d6ea;display:flex;flex-direction:column;align-items:center;gap:4px"><i style="width:1px;height:26px;background:#c9d6ea"></i>PRODUTO</div>
+</div><div class="cap"><b>B14</b>Anotações com linhas de chamada</div></section>
+
+<section class="card bp"><div class="stage">
+  <div style="width:180px;height:180px;border:2px solid #fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;position:relative">
+    <div style="font:700 70px/1 'Space Mono',monospace">JG</div>
+    <div class="dim" style="width:120px"><s></s><i></i>1:1<i></i><s></s></div>
+  </div>
+</div><div class="cap"><b>B15</b>Avatar quadrado</div></section>
+
+</div>
+
+<!-- =================== TERMINAL =================== -->
+<h2>Terminal</h2>
+<p class="sub">Linguagem de código: prompt, cursor, sintaxe.</p>
+<div class="grid">
+
+<section class="card tm"><div class="stage" style="align-items:flex-start;padding:0 40px">
+  <div style="font-size:32px;font-weight:700"><span class="g">&gt;</span> joao.groote<span class="cur"></span></div>
+  <div class="c" style="font-size:11px">// do rascunho ao sistema no ar</div>
+</div><div class="cap"><b>T01</b>Original</div></section>
+
+<section class="card tm" style="background:#fafbfc;color:#1f2328"><div class="stage" style="align-items:flex-start;padding:0 40px">
+  <div style="font-size:32px;font-weight:700"><span style="color:#1a7f37">&gt;</span> joao.groote<span class="cur" style="background:#1a7f37"></span></div>
+  <div style="font-size:11px;color:#59636e">// do rascunho ao sistema no ar</div>
+</div><div class="cap" style="border-top:1px solid #d1d9e0;color:#59636e"><b style="color:#1f2328">T02</b>Modo claro</div></section>
+
+<section class="card tm" style="background:#2a2d33"><div class="stage">
+  <div style="width:340px;border-radius:10px;overflow:hidden;background:#0b0e0b;box-shadow:0 10px 30px rgba(0,0,0,.4)">
+    <div style="height:26px;background:#1c2128;display:flex;align-items:center;gap:6px;padding:0 10px;font-size:10px;color:#8b949e">
+      <span style="width:10px;height:10px;border-radius:50%;background:#ff5f57"></span><span style="width:10px;height:10px;border-radius:50%;background:#febc2e"></span><span style="width:10px;height:10px;border-radius:50%;background:#28c840"></span><span style="margin-left:auto;margin-right:auto">~/joao-groote</span>
+    </div>
+    <div style="padding:22px 18px;font-size:24px;font-weight:700"><span class="g">&gt;</span> joao.groote<span class="cur"></span></div>
+  </div>
+</div><div class="cap" style="background:#0b0e0b"><b>T03</b>Dentro de uma janela de terminal</div></section>
+
+<section class="card tm"><div class="stage" style="align-items:flex-start;padding:0 36px;gap:6px;font-size:15px">
+  <div><span class="c">$</span> npx <b style="font-size:24px">joao-groote</b></div>
+  <div class="c">  instalando ideia...</div>
+  <div class="g">  ✓ sistema no ar<span class="cur"></span></div>
+</div><div class="cap"><b>T04</b>Comando que "instala" você</div></section>
+
+<section class="card tm"><div class="stage" style="font-size:30px;font-weight:700">
+  <div><span class="f">joaoGroote</span><span class="y">(</span><span class="s">ideia</span><span class="y">)</span></div>
+  <div class="c" style="font-size:11px;font-weight:400">→ retorna: sistema</div>
+</div><div class="cap"><b>T05</b>Função: entra ideia, sai sistema</div></section>
+
+<section class="card tm"><div class="stage" style="font-size:16px;font-weight:700">
+  <div style="display:flex;height:40px">
+    <span style="background:#5be7c4;color:#06231c;padding:0 14px 0 14px;display:flex;align-items:center;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%)">joao</span>
+    <span style="background:#2f81f7;color:#fff;padding:0 22px 0 24px;margin-left:-10px;display:flex;align-items:center;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%,14px 50%)">groote</span>
+    <span style="background:#30363d;color:#e6edf3;padding:0 22px 0 24px;margin-left:-10px;display:flex;align-items:center;clip-path:polygon(0 0,calc(100% - 14px) 0,100% 50%,calc(100% - 14px) 100%,0 100%,14px 50%)">main</span>
+  </div>
+</div><div class="cap"><b>T06</b>Prompt em segmentos (powerline)</div></section>
+
+<section class="card tm"><div class="stage">
+  <div style="width:150px;height:150px;border-radius:32px;background:#0b0e0b;border:2px solid #21262d;display:flex;align-items:center;justify-content:center;font-size:54px;font-weight:800"><span class="g">&gt;</span>jg</div>
+</div><div class="cap"><b>T07</b>Ícone / avatar</div></section>
+
+<section class="card tm" style="background:#140c02;background-image:repeating-linear-gradient(0deg,rgba(0,0,0,.25) 0 1px,transparent 1px 3px)"><div class="stage" style="align-items:flex-start;padding:0 40px;color:#ffb000;text-shadow:0 0 8px rgba(255,176,0,.6)">
+  <div style="font-size:32px;font-weight:700">&gt; joao.groote<span class="cur" style="background:#ffb000"></span></div>
+  <div style="font-size:11px;opacity:.75">// do rascunho ao sistema no ar</div>
+</div><div class="cap" style="background:#140c02;border-top:1px solid #3a2a0a;color:#c98a00"><b style="color:#ffb000">T08</b>Monitor âmbar antigo (CRT)</div></section>
+
+<section class="card tm"><div class="stage" style="align-items:flex-start;padding:0 30px;gap:6px;font-size:14px">
+  <div><span class="c">(main)</span> git commit -m <span class="s">"joão groote"</span></div>
+  <div style="font-size:30px;font-weight:700;margin-top:6px">joão groote</div>
+  <div class="c">1 ideia alterada, 1 sistema criado</div>
+</div><div class="cap"><b>T09</b>Git commit</div></section>
+
+<section class="card tm"><div class="stage" style="align-items:flex-start;padding:0 40px;font-size:18px;line-height:1.5;white-space:pre">
+  <div class="y">{</div>
+  <div>  <span class="s">"nome"</span>: <span class="g">"João Groote"</span>,</div>
+  <div>  <span class="s">"faz"</span>: <span class="g">"sistemas"</span></div>
+  <div class="y">}</div>
+</div><div class="cap"><b>T10</b>Objeto JSON</div></section>
+
+<section class="card tm"><div class="stage" style="font-size:32px;font-weight:700">
+  <div><span class="c">&lt;</span><span class="k">JoaoGroote</span> <span class="c">/&gt;</span></div>
+  <div class="c" style="font-size:11px;font-weight:400">componente: sistemas sob medida</div>
+</div><div class="cap"><b>T11</b>Componente (JSX)</div></section>
+
+<section class="card tm"><div class="stage">
+  <div style="font-size:110px;font-weight:800;letter-spacing:-.04em;line-height:1">jg<span class="g">_</span></div>
+</div><div class="cap"><b>T12</b>Iniciais com sublinhado de cursor</div></section>
+
+<section class="card tm" style="background:#0d1117"><div class="stage" style="align-items:stretch;padding:0 30px">
+  <div style="display:grid;grid-template-columns:28px 1fr;row-gap:2px;font-size:28px;font-weight:700;line-height:1.25">
+    <span class="c" style="font-size:12px;font-weight:400;align-self:center">1</span><span>joao</span>
+    <span class="c" style="font-size:12px;font-weight:400;align-self:center">2</span><span><span class="g">.</span>groote</span>
+    <span class="c" style="font-size:12px;font-weight:400;align-self:center">3</span><span class="c" style="font-size:12px;font-weight:400;align-self:center">// sistemas sob medida</span>
+  </div>
+</div><div class="cap" style="background:#0d1117"><b>T13</b>Editor com numeração de linhas</div></section>
+
+<section class="card tm"><div class="stage" style="font-size:16px">
+  <div><span class="k">import</span> <span class="y">{</span> sistemas <span class="y">}</span> <span class="k">from</span></div>
+  <div style="font-size:30px;font-weight:700" class="s">'joao.groote'</div>
+</div><div class="cap"><b>T14</b>Import: a biblioteca é você</div></section>
+
+<section class="card tm" style="background:#1e1e1e"><div class="stage" style="justify-content:flex-end;gap:0">
+  <div style="flex-grow:1;display:flex;align-items:center;font-size:30px;font-weight:700">joao.groote</div>
+  <div style="width:100%;height:28px;background:#007acc;display:flex;align-items:center;gap:16px;padding:0 12px;box-sizing:border-box;font-size:11px;color:#fff"><span>⎇ main</span><span>✓ 0 erros</span><span style="margin-left:auto">sistemas sob medida</span></div>
+</div><div class="cap" style="background:#1e1e1e"><b>T15</b>Barra de status do editor</div></section>
+
+</div>
+<p style="height:60px"></p>
+</div>
+</body>
+</html>

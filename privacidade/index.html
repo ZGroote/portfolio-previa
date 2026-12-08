@@ -1,0 +1,76 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacidade · João Groote</title>
+  <meta name="description" content="Saiba como João Groote usa os dados do agendamento e como pedir acesso, correção ou exclusão.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500&amp;family=Instrument+Serif&amp;display=swap">
+  <link rel="stylesheet" href="../tokens.css">
+  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="privacidade.css">
+</head>
+<body>
+  <nav class="nav priv-nav" aria-label="Principal">
+    <div class="wrap">
+      <a class="logo" href="../" aria-label="João Groote, início">João Groote<b aria-hidden="true">.</b></a>
+      <a class="btn btn-ghost" href="../">Voltar ao site</a>
+    </div>
+  </nav>
+
+  <main class="wrap priv-texto">
+    <header>
+      <h1>Privacidade</h1>
+      <p>João Groote é o controlador dos dados deste site. Isso quer dizer que ele é responsável por decidir como eles são usados.</p>
+    </header>
+
+    <section aria-labelledby="agendamento">
+      <h2 id="agendamento">Agendamento</h2>
+      <p>Ao marcar uma conversa, você informa seu nome e e-mail. Se quiser, também pode informar sua empresa e escrever uma mensagem. João usa esses dados para marcar a conversa e enviar os e-mails sobre ela.</p>
+      <p>Os dados do agendamento ficam no Supabase, em um servidor em São Paulo. O Google Agenda registra o compromisso, o Google Meet fornece o link da conversa e o Gmail envia os e-mails. João não vende esses dados nem os compartilha para marketing.</p>
+    </section>
+
+    <section aria-labelledby="protecao">
+      <h2 id="protecao">Proteção contra abuso</h2>
+      <p>Para limitar tentativas de agendamento, o site transforma seu endereço IP em um código embaralhado, chamado hash. O prazo de guarda desse código é de até 24 horas. Quando ativado, o Cloudflare Turnstile verifica se a tentativa parece vir de uma pessoa.</p>
+    </section>
+
+    <section aria-labelledby="medicao">
+      <h2 id="medicao">Medição de uso</h2>
+      <p>O site tem uma ferramenta própria para medir visitas às páginas, uso das seções, cliques, erros e velocidade de carregamento. Essa medição não usa cookies nem coleta dados pessoais. Ela não lê formulários nem guarda o endereço completo da página com seus parâmetros. O identificador da sessão no navegador é descartado ao fechar a aba.</p>
+    </section>
+
+    <section aria-labelledby="aparelho">
+      <h2 id="aparelho">No seu aparelho</h2>
+      <p>O site usa o armazenamento local do navegador para lembrar a conversa marcada. Assim, quando você volta no mesmo navegador, o site pode mostrar “Sua conversa é…” com o dia e o horário.</p>
+    </section>
+
+    <section aria-labelledby="prazos">
+      <h2 id="prazos">Prazo de guarda</h2>
+      <p>O prazo de guarda dos dados do agendamento é de até 12 meses após a data da conversa.</p>
+    </section>
+
+    <section aria-labelledby="direitos">
+      <h2 id="direitos">Seus direitos</h2>
+      <p>Pela Lei Geral de Proteção de Dados (LGPD), você pode pedir para ver, corrigir ou apagar seus dados. Use o link “Remarcar ou cancelar” no e-mail da conversa para gerenciar o agendamento. Para pedir acesso, correção ou exclusão dos seus dados, responda ao próprio e-mail.</p>
+      <!-- TODO(João): e-mail de contato -->
+    </section>
+
+    <p class="muted">Última atualização em <time datetime="2026-11-28">28 de novembro de 2026</time>.</p>
+  </main>
+
+  <footer class="rodape">
+    <div class="wrap">
+      <div class="carimbo">
+        <div><span class="label">Projeto</span>Portfólio</div>
+        <div><span class="label">Autor</span>João Groote</div>
+        <div><span class="label">Escala</span>1:1</div>
+        <div><span class="label">Folha</span>01 / 01 · 2026</div>
+        <div class="links"><span aria-current="page">Privacidade</span></div>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
